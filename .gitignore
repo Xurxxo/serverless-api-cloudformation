@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+build/
+dist/
+*.egg-info/
+packaged.yaml
+.aws-sam/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+*.log
+.env
