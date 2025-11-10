@@ -1,0 +1,46 @@
+# API Request Examples
+# Replace YOUR-API-URL with your actual API Gateway URL
+
+@apiUrl = https://YOUR-API-URL.execute-api.us-east-1.amazonaws.com/prod
+
+### Create Item
+POST {{apiUrl}}/items
+Content-Type: application/json
+
+{
+  "name": "Laptop",
+  "price": 999.99,
+  "category": "electronics",
+  "brand": "TechCorp"
+}
+
+### List All Items
+GET {{apiUrl}}/items
+
+### Get Specific Item
+GET {{apiUrl}}/items/YOUR-ITEM-ID
+
+### Update Item
+PUT {{apiUrl}}/items/YOUR-ITEM-ID
+Content-Type: application/json
+
+{
+  "name": "Gaming Laptop",
+  "price": 1299.99,
+  "category": "electronics"
+}
+
+### Delete Item
+DELETE {{apiUrl}}/items/YOUR-ITEM-ID
+
+### Create Another Item
+POST {{apiUrl}}/items
+Content-Type: application/json
+
+{
+  "name": "Smartphone",
+  "price": 699.99,
+  "category": "electronics",
+  "brand": "PhoneCorp",
+  "inStock": true
+}
